@@ -1,0 +1,29 @@
+{
+  "repo": "Acer-Spin-Hackintosh-EFI",
+  "org": "ocboot",
+  "platform": "Intel",
+  "device_type": "Laptop",
+  "display_name": "Acer Spin",
+  "description": "OpenCore 1.0.8 Hackintosh EFI configurations for Acer Spin (1 models) — https://ocboot.com",
+  "topics": [
+    "hackintosh",
+    "opencore",
+    "opencore-efi",
+    "efi",
+    "macos",
+    "ocboot",
+    "laptop",
+    "intel",
+    "acer",
+    "spin"
+  ],
+  "models": [
+    {
+      "rel": "笔记本/Intel/Acer/Spin/SP513-54N",
+      "slug": "acer-spin-sp513-54n-efi",
+      "title_en": "Acer Spin SP513-54N",
+      "folder": "Acer-Spin-SP513-54N",
+      "version": "1.0.8"
+    }
+  ]
+}
