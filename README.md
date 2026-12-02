@@ -17,7 +17,7 @@
 
 ## Supported Models
 
-- **Acer Spin SP513-54N** — [EFI Download](https://github.com/ocboot/Acer-Spin-Hackintosh-EFI/releases/download/latest/Acer-Spin-SP513-54N-EFI.7z) · [Details](https://ocboot.com/acer-spin-sp513-54n-efi/)
+- **Acer Spin SP513-54N** — [EFI Download](https://github.com/ocboot/Acer-Spin-Hackintosh-EFI/releases/download/latest/Acer-Spin-SP513-54N-EFI.7z) · [Details](https://ocboot.com/acer-spin-sp513-54n-hackintosh-efi/)
 
 ## Installation Guide
 
